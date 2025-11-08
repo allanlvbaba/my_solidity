@@ -6,56 +6,56 @@
 	"output": {
 		"abi": [
 			{
+				"anonymous": false,
 				"inputs": [
 					{
+						"indexed": false,
 						"internalType": "address",
-						"name": "newOwner",
+						"name": "sender",
 						"type": "address"
-					}
-				],
-				"name": "changeOwner",
-				"outputs": [],
-				"stateMutability": "nonpayable",
-				"type": "function"
-			},
-			{
-				"inputs": [],
-				"name": "getAddress",
-				"outputs": [
+					},
 					{
-						"internalType": "address",
-						"name": "",
-						"type": "address"
-					}
-				],
-				"stateMutability": "view",
-				"type": "function"
-			},
-			{
-				"inputs": [],
-				"name": "owner",
-				"outputs": [
-					{
-						"internalType": "address",
-						"name": "",
-						"type": "address"
-					}
-				],
-				"stateMutability": "view",
-				"type": "function"
-			},
-			{
-				"inputs": [],
-				"name": "test",
-				"outputs": [
-					{
+						"indexed": false,
 						"internalType": "uint256",
-						"name": "",
+						"name": "amount",
+						"type": "uint256"
+					},
+					{
+						"indexed": false,
+						"internalType": "bytes",
+						"name": "data",
+						"type": "bytes"
+					}
+				],
+				"name": "FallbackCalled",
+				"type": "event"
+			},
+			{
+				"anonymous": false,
+				"inputs": [
+					{
+						"indexed": false,
+						"internalType": "address",
+						"name": "sender",
+						"type": "address"
+					},
+					{
+						"indexed": false,
+						"internalType": "uint256",
+						"name": "amount",
 						"type": "uint256"
 					}
 				],
-				"stateMutability": "pure",
-				"type": "function"
+				"name": "Received",
+				"type": "event"
+			},
+			{
+				"stateMutability": "payable",
+				"type": "fallback"
+			},
+			{
+				"stateMutability": "payable",
+				"type": "receive"
 			}
 		],
 		"devdoc": {
@@ -71,7 +71,7 @@
 	},
 	"settings": {
 		"compilationTarget": {
-			"my_study/upgrade/TokenDemo.sol": "MyContract"
+			"my_study/upgrade/receiveAndtransfer.sol": "MyContract"
 		},
 		"evmVersion": "shanghai",
 		"libraries": {},
@@ -85,12 +85,12 @@
 		"remappings": []
 	},
 	"sources": {
-		"my_study/upgrade/TokenDemo.sol": {
-			"keccak256": "0xca4aae61228002bedef27b8e25f69c6caa475fd3346887632db9c2d0575627f9",
+		"my_study/upgrade/receiveAndtransfer.sol": {
+			"keccak256": "0x0c6257c2e6671736497439fd235a6d67a6166d897fcc4c113bdb2620e05fbb9f",
 			"license": "MIT",
 			"urls": [
-				"bzz-raw://530c99285dfc6ce9023e4eddd13c1afa5b719bcc6c0cfed8b673223815b72c80",
-				"dweb:/ipfs/Qmdth3xyhZejaZZ2sMhVzofZzCFvUTyXJ1j6xZ42a1415Z"
+				"bzz-raw://d39f6f7b96fe6c14d966a585e52df51d07b6e6b0e958d9779a75592013643720",
+				"dweb:/ipfs/QmSPYFBT6zuqcyUDmUm9W8jtMF9nQvzcEYfkQRC2w6zLKw"
 			]
 		}
 	},
