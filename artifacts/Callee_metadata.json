@@ -1,0 +1,77 @@
+{
+	"compiler": {
+		"version": "0.8.26+commit.8a97fa7a"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"inputs": [],
+				"stateMutability": "nonpayable",
+				"type": "constructor"
+			},
+			{
+				"inputs": [],
+				"name": "testMsg",
+				"outputs": [
+					{
+						"internalType": "address",
+						"name": "",
+						"type": "address"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [],
+				"name": "testTx",
+				"outputs": [
+					{
+						"internalType": "address",
+						"name": "",
+						"type": "address"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"my_study/upgrade/msgVsTx.sol": "Callee"
+		},
+		"evmVersion": "shanghai",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"my_study/upgrade/msgVsTx.sol": {
+			"keccak256": "0xdd977172caf57dabb42e164a0808f247a7c4bec7e584dcff92f26539b0f56539",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://a5ab330d92bd6112c03703a6e8f87f3adfe7b7af2d2cae2e4e53d2ef10c4bfbe",
+				"dweb:/ipfs/QmRfN9RByQVeJ4MxweaWqc7CuEYAqQHKm6qmjknXJKgHtv"
+			]
+		}
+	},
+	"version": 1
+}

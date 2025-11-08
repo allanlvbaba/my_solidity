@@ -1,0 +1,83 @@
+{
+	"compiler": {
+		"version": "0.8.26+commit.8a97fa7a"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"inputs": [],
+				"stateMutability": "nonpayable",
+				"type": "constructor"
+			},
+			{
+				"inputs": [],
+				"name": "he",
+				"outputs": [
+					{
+						"internalType": "contract handleError",
+						"name": "",
+						"type": "address"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "bool",
+						"name": "condition",
+						"type": "bool"
+					}
+				],
+				"name": "tryCatch",
+				"outputs": [
+					{
+						"internalType": "string",
+						"name": "",
+						"type": "string"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"my_study/upgrade/code.sol": "catchTryContract"
+		},
+		"evmVersion": "shanghai",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"my_study/upgrade/code.sol": {
+			"keccak256": "0xa7a380d0a66f220285c4e4e3006e98db4ff38a3844165a5c932b8e2dab645467",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://ac9bea9996756794f9ce9c980a07d7b617740b87de73f472752b54b85034b8aa",
+				"dweb:/ipfs/QmNYYQQtrTAKNdHb5M8Re9rLjdYCRUtacWJGztur7AzZEQ"
+			]
+		}
+	},
+	"version": 1
+}

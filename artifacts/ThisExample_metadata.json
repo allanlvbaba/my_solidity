@@ -1,0 +1,72 @@
+{
+	"compiler": {
+		"version": "0.8.26+commit.8a97fa7a"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"inputs": [],
+				"name": "getContractAddress",
+				"outputs": [
+					{
+						"internalType": "address",
+						"name": "",
+						"type": "address"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [],
+				"name": "getContractBalance",
+				"outputs": [
+					{
+						"internalType": "uint256",
+						"name": "",
+						"type": "uint256"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"my_study/upgrade/MessageInfo.sol": "ThisExample"
+		},
+		"evmVersion": "shanghai",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"my_study/upgrade/MessageInfo.sol": {
+			"keccak256": "0x3133a8ee8b112d65fa0b17a4fa2277d6b2f8733dc7d479c13b7e8888d84caeda",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://0309cae69fa390aa7f0dfd788f1b0ce633f385448c405340177459aebf78a8ea",
+				"dweb:/ipfs/QmTAzjwySVgfX5Vib8EzCxqzFkejUfjiyoiLh5va8FYsQL"
+			]
+		}
+	},
+	"version": 1
+}
